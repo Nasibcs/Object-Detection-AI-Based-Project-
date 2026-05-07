@@ -36,3 +36,5 @@ DEFAULT_CAMERA_INDEX = 0
 
 # Preview / recording size hints (actual stream may differ)
 PREVIEW_MAX_WIDTH = 960
+
+# this is a comment just for checking the changes
